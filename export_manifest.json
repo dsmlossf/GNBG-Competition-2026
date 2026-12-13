@@ -1,0 +1,28 @@
+{
+  "edition": "GNBG-III 2026",
+  "export_date": "2026-12-13",
+  "source_archive": "GNBG-Competition-2026-main.zip",
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "README.txt": "a480f1d1747b895349e650b6d8c098fb4295db9120065a2a0bd409f214ec9851",
+    "SOURCE_NOTES.md": "05d81fd101bd84d3b630f41a3a425125c55411891ec670d74c55b26d31ae51fc",
+    "assets/acelogo.png": "7eaa19539b423658af0454c9bb48391182a6a1bdea203c9915558a1eb1be3984",
+    "assets/amir.jpg": "43c4d706a2e9a58d6f512cba183715a6002bbcfc8d5bf98b0a4e709972e6fbc6",
+    "assets/app.js": "05d40edaa9eb12d2b1c03c876b304629fb6c824c0c1e828c306767439a29d081",
+    "assets/deb.jpg": "71cb3d36e58a18baee6f1788386e64e82a4fe72f17608bfe19aaafc92aef37cd",
+    "assets/fig1.jpg": "ef4ccc8aba007ae309bb0c24df07a9842eb684e26cfe5f459eaeadda70aed207",
+    "assets/fig2.jpg": "77e21dbafdb2e9999d128cf3db3f8ea374af43fffd0a93c1959ad7536051d729",
+    "assets/logo.png": "66a475cab3b3efa1bac7ff7cc3c2cffc08eec9e3b07c4d03626654da35aec569",
+    "assets/logo2.png": "b8cc224d15a26c733c13b7929ca3a00a5ab4fb8633537f809e09a59b06ee51db",
+    "assets/rohit.jpg": "77470b9150cf8c4ce61bfd58fc3d171e195ec19a7868050c20b9c7f5dafcb395",
+    "assets/styles.css": "7c77ec0b9ed573818433ca0bdabac639fc69e6f54d0f583506f9a775d084f4b9",
+    "downloads/GNBG_III_2026_Benchmark_Summary.json": "11034ce2125077bccf1a5548b85e6b64b7b705d479fa2abe6f3209c781bf004f",
+    "downloads/GNBG_III_2026_Published_Rankings.csv": "062990c2cd586ccfd786976c3c824830bcb903edf12ee9fcb4c63f5114fea29c",
+    "downloads/GNBG_III_Citation.bib": "af9a340b1fcb2c4e3e5d99fe873cd82d2ffabc63694bdc242d9c1f0a70fefa03",
+    "downloads/GNBG_III_Citation.enw": "6a320714aad89a3cd3c3f260d6ea1b950e4f9de2e933a2e573570500d0e06a47",
+    "downloads/GNBG_III_Citation.json": "9b4548e51956707395641049318d6db46d5fdf9a8954e762dad887f760cc56f7",
+    "downloads/GNBG_III_Citation.ris": "35af8a61badc9855a2f9e2e52f426e040ff5923531e1f9b3979c14ba615f6070",
+    "downloads/GNBG_III_Citation.txt": "7a7092ffed5aa77b3f6557fea465bab21a03be40d2aadebcf4a3bac3052d6995",
+    "index.html": "d80942c6be9f881c3c716e335d6e19b33ac99921d19562f90263d2af28ecf455"
+  }
+}

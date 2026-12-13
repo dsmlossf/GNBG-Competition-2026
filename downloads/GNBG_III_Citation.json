@@ -1,0 +1,30 @@
+[
+  {
+    "id": "salgotra2026gnbg",
+    "type": "paper-conference",
+    "title": "GNBG-III: A Property-Aware Benchmark Suite for Diagnosing Continuous Black-Box Optimizers",
+    "author": [
+      {
+        "family": "Salgotra",
+        "given": "Rohit"
+      },
+      {
+        "family": "Deb",
+        "given": "Kalyanmoy"
+      },
+      {
+        "family": "Gandomi",
+        "given": "Amir H"
+      }
+    ],
+    "container-title": "Proceedings of the Genetic and Evolutionary Computation Conference Companion",
+    "page": "1507-1510",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  }
+]

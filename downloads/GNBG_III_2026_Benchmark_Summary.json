@@ -1,0 +1,94 @@
+{
+  "edition": "GNBG-III 2026",
+  "venues": [
+    "GECCO 2026",
+    "IEEE WCCI 2026 / CEC"
+  ],
+  "status": "completed; published rankings retained",
+  "problems": 24,
+  "runs_per_problem": 30,
+  "evaluation_budget_per_run": 500000,
+  "maximum_runs_for_24_problems": 720,
+  "maximum_evaluations_for_24_problems": 360000000,
+  "ranking": "Total weighted rank across all test cases; archived rules apply.",
+  "targets": [
+    0.1,
+    0.001,
+    1e-05,
+    1e-08
+  ],
+  "groups": [
+    {
+      "label": "Foundational tests",
+      "first": 1,
+      "last": 6,
+      "description": "Smooth, analytic foundational problems."
+    },
+    {
+      "label": "Coupled interactions evaluation",
+      "first": 7,
+      "last": 10,
+      "description": "Tests of coupled variable interactions."
+    },
+    {
+      "label": "Multimodality and asymmetry",
+      "first": 11,
+      "last": 16,
+      "description": "Problems covering multimodality and asymmetric landscape responses."
+    },
+    {
+      "label": "Hard static hybrids",
+      "first": 17,
+      "last": 22,
+      "description": "Combined structural difficulties in the hard static hybrid group."
+    },
+    {
+      "label": "Robustness and dynamic adaptation tracks",
+      "first": 23,
+      "last": 24,
+      "description": "The robustness and dynamic adaptation tracks identified in the original suite description."
+    }
+  ],
+  "source_repository": "https://github.com/rohitsalgotra/GNBG-III",
+  "protocol_url": "https://github.com/rohitsalgotra/GNBG-III/blob/main/GNBG_III_Competition_Protocols.pdf",
+  "contact": "nicresearchgroup@gmail.com",
+  "original_submission_email": "dsmlossf@gmail.com",
+  "published_ranks": [
+    {
+      "rank": 1,
+      "algorithm": "GNBG Hybrid NeuroLate"
+    },
+    {
+      "rank": 1,
+      "algorithm": "APEX"
+    },
+    {
+      "rank": 2,
+      "algorithm": "PRISM"
+    },
+    {
+      "rank": 3,
+      "algorithm": "LSHADE-EPC-CD"
+    }
+  ],
+  "citation": {
+    "key": "salgotra2026gnbg",
+    "title": "GNBG-III: A Property-Aware Benchmark Suite for Diagnosing Continuous Black-Box Optimizers",
+    "authors": [
+      "Rohit Salgotra",
+      "Kalyanmoy Deb",
+      "Amir H. Gandomi"
+    ],
+    "booktitle": "Proceedings of the Genetic and Evolutionary Computation Conference Companion",
+    "pages": "1507--1510",
+    "year": 2026,
+    "bibtex_file": "downloads/GNBG_III_Citation.bib",
+    "download_formats": {
+      "bib": "downloads/GNBG_III_Citation.bib",
+      "ris": "downloads/GNBG_III_Citation.ris",
+      "enw": "downloads/GNBG_III_Citation.enw",
+      "json": "downloads/GNBG_III_Citation.json",
+      "txt": "downloads/GNBG_III_Citation.txt"
+    }
+  }
+}
